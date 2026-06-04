@@ -1,0 +1,50 @@
+[
+  {
+    "code": "SPEC-010",
+    "genre": "痛感",
+    "title": "痛みはいつ現実になるのか",
+    "summary": "痛みそのものではなく、動き方、躊躇、速度低下まで含めて現実感が立ち上がる過程を読む標本。",
+    "keywords": ["痛み", "回復初期", "行動変化"],
+    "path": "./articles/pain-becomes-real.html"
+  },
+  {
+    "code": "SPEC-012",
+    "genre": "痛感",
+    "title": "回復のふりをする身体",
+    "summary": "痛みが減ったあとにも残る用心深さや避け方から、回復のズレを観測する標本。",
+    "keywords": ["回復", "代償動作", "慎重さ"],
+    "path": "./articles/body-pretends-to-recover.html"
+  },
+  {
+    "code": "SPEC-021",
+    "genre": "微熱",
+    "title": "不調が言葉になる前の観測",
+    "summary": "はっきり壊れてはいないのに崩れ始めている日を、睡眠、呼吸、集中から読み解く標本。",
+    "keywords": ["疲労", "集中", "睡眠"],
+    "path": "./articles/before-discomfort-has-words.html"
+  },
+  {
+    "code": "SPEC-024",
+    "genre": "微熱",
+    "title": "休息が下手な人の回復設計",
+    "summary": "休めない、休んでも戻らない感覚を前提に、休息の質を再設計する標本。",
+    "keywords": ["休息", "回復", "生活設計"],
+    "path": "./articles/rest-design-for-poor-resters.html"
+  },
+  {
+    "code": "SPEC-031",
+    "genre": "再起",
+    "title": "戻りたい気持ちと怖さを同時に扱う",
+    "summary": "再開したい衝動と再発への恐れを敵対させず、段階的に扱う標本。",
+    "keywords": ["再起", "怖さ", "段階"],
+    "path": "./articles/return-and-fear.html"
+  },
+  {
+    "code": "SPEC-035",
+    "genre": "再起",
+    "title": "再発の予兆を拾う方法",
+    "summary": "崩れる直前ではなく、崩れ方が似てくる前段階を拾うための観測標本。",
+    "keywords": ["再発予防", "予兆", "セルフ観察"],
+    "path": "./articles/catching-relapse-signs.html"
+  }
+]

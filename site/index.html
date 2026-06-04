@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>夜間標本航海録</title>
+    <meta
+      name="description"
+      content="身体、感情、癖、違和感を二文字の観測語として採集し、観測記録と標本ページへ接続する夜の知識アトラス。"
+    >
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    >
+    <meta name="referrer" content="no-referrer">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="paper-noise" aria-hidden="true"></div>
+    <main class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Confidential Atlas Log</p>
+        <div class="hero-heading">
+          <div>
+            <p class="ledger-id">Specimen Route 00</p>
+            <h1>夜間標本航海録</h1>
+            <p class="lead">
+              昼のあいだに説明しきれなかった違和感を、夜のうちに採集し、
+              あとから知識として読み直すための保管庫です。
+            </p>
+          </div>
+          <aside class="stamp-note">
+            <span class="stamp">極秘</span>
+            <p>観測語は入口です。意味ではなく、まず引っかかりから読んでください。</p>
+          </aside>
+        </div>
+        <div class="margin-scribbles" aria-hidden="true">
+          <span>微熱</span>
+          <span>退路</span>
+          <span>反復</span>
+          <span>再観測</span>
+        </div>
+      </header>
+
+      <section class="intro-grid" aria-label="概要">
+        <article class="paper-card">
+          <h2>観測記録</h2>
+          <p>
+            身体、感情、行動、癖、違和感についての短い記録です。短文中心で、
+            更新されるたびに世界の地図が少しずつ変わります。
+          </p>
+        </article>
+        <article class="paper-card">
+          <h2>標本ページ</h2>
+          <p>
+            ひとつのテーマを深掘りする本編です。痛み、回復、休息、予兆などを、
+            読める知識として保管します。
+          </p>
+        </article>
+        <article class="paper-card">
+          <h2>航海規則</h2>
+          <p>
+            説明の前に観測を置くこと。余白に残った本音を消さないこと。
+            欠番があることを恐れないこと。
+          </p>
+        </article>
+      </section>
+
+      <section class="section-block" aria-labelledby="genres-heading">
+        <div class="section-heading">
+          <p class="section-index">01</p>
+          <h2 id="genres-heading">観測語の棚</h2>
+        </div>
+        <div id="genre-grid" class="genre-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section-block" aria-labelledby="observations-heading">
+        <div class="section-heading">
+          <p class="section-index">02</p>
+          <h2 id="observations-heading">最新観測</h2>
+        </div>
+        <div id="observation-list" class="observation-list" aria-live="polite"></div>
+      </section>
+
+      <section class="section-block" aria-labelledby="specimens-heading">
+        <div class="section-heading">
+          <p class="section-index">03</p>
+          <h2 id="specimens-heading">深層標本</h2>
+        </div>
+        <div id="specimen-list" class="specimen-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

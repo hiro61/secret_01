@@ -1,0 +1,26 @@
+[
+  {
+    "id": "00-01",
+    "word": "痛感",
+    "reading": "つうかん",
+    "description": "もう誤魔化せない痛みや現実味が、急に輪郭を持つ瞬間の保管語。",
+    "related": ["痛み", "回復初期", "現実味"],
+    "path": "./genres/tsuukan.html"
+  },
+  {
+    "id": "00-02",
+    "word": "微熱",
+    "reading": "びねつ",
+    "description": "壊れてはいないが正常でもない、曖昧な不調と鈍い揺れを置く棚。",
+    "related": ["疲労", "睡眠", "自律神経"],
+    "path": "./genres/binetsu.html"
+  },
+  {
+    "id": "00-03",
+    "word": "再起",
+    "reading": "さいき",
+    "description": "戻りたい気持ちと、また崩れるかもしれない恐れが同居する入口。",
+    "related": ["再発予防", "段階的復帰", "怖さ"],
+    "path": "./genres/saiki.html"
+  }
+]

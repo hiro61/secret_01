@@ -1,0 +1,32 @@
+name: Repository Hygiene
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Reject tracked environment files
+        run: |
+          if git ls-files | grep -E '(^|/)\.env($|\.)'; then
+            echo "Tracked .env file detected."
+            exit 1
+          fi
+
+      - name: Reject common secret patterns
+        run: |
+          patterns='BEGIN PRIVATE KEY|ghp_[A-Za-z0-9]{36,}|github_pat_[A-Za-z0-9_]+|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z\-_]{35}|xox[baprs]-|sk-[A-Za-z0-9]{20,}'
+          if git grep -nE "$patterns" -- . ':(exclude)SECURITY.md'; then
+            echo "Possible secret detected."
+            exit 1
+          fi
